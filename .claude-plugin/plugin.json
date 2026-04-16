@@ -1,0 +1,13 @@
+{
+  "name": "apple-copy",
+  "version": "1.0.0",
+  "description": "Analyse and rewrite copy using Apple's vocabulary and structural patterns. Audits hedges, passive voice, jargon, and unpaired specs — then rewrites into Apple-grade copy with two variants (light and full) and an annotated change log.",
+  "author": {
+    "name": "Kyle Marham",
+    "url": "https://github.com/kylemarham"
+  },
+  "license": "MIT",
+  "components": {
+    "commands": ["apple-copy"]
+  }
+}

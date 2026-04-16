@@ -1,0 +1,34 @@
+{
+  "name": "apple-copy",
+  "source": {
+    "source": "github",
+    "repo": "kylemarham/apple-copy-skill"
+  },
+  "description": "Analyse and rewrite copy using Apple's vocabulary and structural patterns. Scores copy across 5 categories, then rewrites with two variants — Apple Light (vocabulary only) and Apple Full (vocabulary + structure). Works on homepages, blog posts, and documents.",
+  "version": "1.0.0",
+  "category": "productivity",
+  "keywords": [
+    "copywriting",
+    "marketing",
+    "apple",
+    "copy",
+    "writing",
+    "homepage",
+    "blog",
+    "content",
+    "rewrite"
+  ],
+  "author": {
+    "name": "Kyle Marham",
+    "email": "me@kylemarham.co.uk",
+    "url": "https://github.com/kylemarham"
+  },
+  "homepage": "https://github.com/kylemarham/apple-copy-skill",
+  "repository": "https://github.com/kylemarham/apple-copy-skill",
+  "license": "MIT",
+  "components": {
+    "commands": 1,
+    "total": 1
+  },
+  "featured": false
+}

@@ -1,0 +1,11 @@
+{
+  "name": "apple-copy",
+  "owner": { "name": "Kyle Marham" },
+  "plugins": [
+    {
+      "name": "apple-copy",
+      "source": { "source": "github", "repo": "kylemarham/apple-copy-skill" },
+      "description": "Analyse and rewrite copy using Apple's vocabulary and structural patterns. Audits hedges, passive voice, jargon, and unpaired specs — then rewrites into Apple-grade copy with two variants (light and full)."
+    }
+  ]
+}
